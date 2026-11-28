@@ -40,20 +40,6 @@ Every push builds the app (`.github/workflows/build.yml`). Open the **Actions** 
 The exe is not code-signed, so Windows SmartScreen may warn about it.
 Exit ClipVault from the tray before updating or uninstalling. Uninstalling keeps your history in `%LOCALAPPDATA%\ClipVault`.
 
-## Quick build
-Double-click `build.bat`. The result is `publish\ClipVault.exe`.
-
-## Run and publish
-Requires Windows 10/11 and the .NET 10 SDK.
-
-```powershell
-dotnet run
-dotnet publish -c Release -r win-x64 --self-contained true
-```
-
-Output: `bin\Release\net10.0-windows\win-x64\publish`.
-Turn on "Start with Windows" from the published copy, and again if you move it.
-
 ## Privacy and limits
 - History is stored **unencrypted** in `%LOCALAPPDATA%\ClipVault` and is not uploaded.
 - Not every app marks sensitive content. Pause capture before copying secrets.
